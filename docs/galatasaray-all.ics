@@ -358,16 +358,18 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nSonuç: 1-1\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:026895cc10d1512646eac728@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261205T143048Z
+LAST-MODIFIED:20261205T143048Z
+SEQUENCE:1
 SUMMARY:Galatasaray - Çaykur Rizespor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261204T170000Z
 DTEND:20261204T191500Z
 STATUS:CONFIRMED
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nKaynak: TFF (Türki
- ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
- d=317907
+DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 3-2\nKaynak
+ : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
+ ageId=29&macId=317907
 END:VEVENT
 BEGIN:VEVENT
 UID:5fc946c2b790c7c8a8ca99b3@galatasaray-calendar
@@ -459,18 +461,17 @@ DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 13. Haft
 END:VEVENT
 BEGIN:VEVENT
 UID:c08cceaa7d53532de8e151b3@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261205T143048Z
+LAST-MODIFIED:20261205T143048Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Galatasaray
 CATEGORIES:Galatasaray,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+STATUS:CONFIRMED
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 14. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee0e9279bdb0fd364f4b05e@galatasaray-calendar

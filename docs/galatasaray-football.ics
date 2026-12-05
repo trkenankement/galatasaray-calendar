@@ -234,16 +234,18 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nSonuç: 1-1\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:026895cc10d1512646eac728@galatasaray-calendar
-DTSTAMP:20261108T005005Z
+DTSTAMP:20261205T143048Z
+LAST-MODIFIED:20261205T143048Z
+SEQUENCE:1
 SUMMARY:Galatasaray - Çaykur Rizespor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261204T170000Z
 DTEND:20261204T191500Z
 STATUS:CONFIRMED
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nKaynak: TFF (Türki
- ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
- d=317907
+DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 3-2\nKaynak
+ : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
+ ageId=29&macId=317907
 END:VEVENT
 BEGIN:VEVENT
 UID:022aec8cf8717419ce337763@galatasaray-calendar
