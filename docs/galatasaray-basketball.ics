@@ -134,7 +134,9 @@ DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 9. Hafta
 END:VEVENT
 BEGIN:VEVENT
 UID:5fc946c2b790c7c8a8ca99b3@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261206T022920Z
+LAST-MODIFIED:20261206T022920Z
+SEQUENCE:1
 SUMMARY:Tofaş - Galatasaray
 CATEGORIES:Galatasaray,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART:20261205T173000Z
@@ -142,7 +144,8 @@ DTEND:20261205T193000Z
 STATUS:CONFIRMED
 LOCATION:Tofaş Spor Salonu\, Bursa
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 10. Haft
- a\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Federasyonu)
+ a\nSonuç: 59-68\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Fede
+ rasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:745bdc625d3937071ff96faf@galatasaray-calendar
