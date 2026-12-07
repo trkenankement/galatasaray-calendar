@@ -122,12 +122,15 @@ DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 2. Hafta
 END:VEVENT
 BEGIN:VEVENT
 UID:190c74b37d5cbe463a31c835@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261207T051237Z
+LAST-MODIFIED:20261207T051237Z
+SEQUENCE:1
 SUMMARY:Galatasaray - Kasımpaşa
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261009T170000Z
 DTEND:20261009T191500Z
 STATUS:CONFIRMED
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 7. Hafta\nSonuç: 3-1\nKaynak:
   TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pa
  geId=29&macId=317844
@@ -159,12 +162,15 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 2. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:f44a67ba72b7cdf34fb8d3e8@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261207T051237Z
+LAST-MODIFIED:20261207T051237Z
+SEQUENCE:1
 SUMMARY:Gençlerbirliği - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261017T130000Z
 DTEND:20261017T151500Z
 STATUS:CONFIRMED
+LOCATION:Eryaman Stadyumu
 DESCRIPTION:Futbol · Trendyol Süper Lig · 8. Hafta\nSonuç: 0-1\nKaynak:
   TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pa
  geId=29&macId=317851
@@ -211,24 +217,30 @@ DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 5. Hafta
 END:VEVENT
 BEGIN:VEVENT
 UID:11c4eafcaea0add0de5e2c47@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261207T051237Z
+LAST-MODIFIED:20261207T051237Z
+SEQUENCE:1
 SUMMARY:Galatasaray - Fenerbahçe
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261026T183000Z
 DTEND:20261026T204500Z
 STATUS:CONFIRMED
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 9. Hafta\nSonuç: 2-1\nKaynak:
   TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pa
  geId=29&macId=317862
 END:VEVENT
 BEGIN:VEVENT
 UID:1adfb2a28c1164bc31c8ebd9@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261207T051237Z
+LAST-MODIFIED:20261207T051237Z
+SEQUENCE:1
 SUMMARY:Tümosan Konyaspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261030T170000Z
 DTEND:20261030T191500Z
 STATUS:CONFIRMED
+LOCATION:Medaş Konya Büyükşehir Stadyumu\, Konya
 DESCRIPTION:Futbol · Trendyol Süper Lig · 10. Hafta\nSonuç: 0-4\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317870
@@ -260,12 +272,15 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 4. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:268c2e68a692985e368cabec@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261207T051237Z
+LAST-MODIFIED:20261207T051237Z
+SEQUENCE:1
 SUMMARY:Galatasaray - Amed Sportif Faaliyetler
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261107T160000Z
 DTEND:20261107T181500Z
 STATUS:CONFIRMED
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 11. Hafta\nSonuç: 4-3\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317880
@@ -343,28 +358,30 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 5. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:d29bc510166ad08333ae9859@galatasaray-calendar
-DTSTAMP:20261207T024236Z
-LAST-MODIFIED:20261207T024236Z
-SEQUENCE:2
+DTSTAMP:20261207T051237Z
+LAST-MODIFIED:20261207T051237Z
+SEQUENCE:3
 SUMMARY:Beşiktaş - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261130T180000Z
 DTEND:20261130T201500Z
 STATUS:CONFIRMED
+LOCATION:Beşiktaş Park\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nSonuç: 1-1\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317899
 END:VEVENT
 BEGIN:VEVENT
 UID:026895cc10d1512646eac728@galatasaray-calendar
-DTSTAMP:20261207T024236Z
-LAST-MODIFIED:20261207T024236Z
-SEQUENCE:2
+DTSTAMP:20261207T051237Z
+LAST-MODIFIED:20261207T051237Z
+SEQUENCE:3
 SUMMARY:Galatasaray - Çaykur Rizespor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261204T170000Z
 DTEND:20261204T191500Z
 STATUS:CONFIRMED
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 3-2\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317907
