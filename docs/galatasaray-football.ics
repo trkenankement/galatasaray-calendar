@@ -247,15 +247,17 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 3-2\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:022aec8cf8717419ce337763@galatasaray-calendar
-DTSTAMP:20261108T005005Z
+DTSTAMP:20261209T055707Z
+LAST-MODIFIED:20261209T055707Z
+SEQUENCE:1
 SUMMARY:AEK Athens - Galatasaray
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261208T200000Z
 DTEND:20261208T221500Z
 STATUS:CONFIRMED
 LOCATION:AEK Arena\, Athens
-DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nKay
- nak: UEFA
+DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
+ uç: 3-3\nKaynak: UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:334d07ba208faa5ba89ee88e@galatasaray-calendar
