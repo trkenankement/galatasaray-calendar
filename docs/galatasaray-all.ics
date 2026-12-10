@@ -400,13 +400,15 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:334d07ba208faa5ba89ee88e@galatasaray-calendar
-DTSTAMP:20261109T010613Z
+DTSTAMP:20261210T095015Z
+LAST-MODIFIED:20261210T095015Z
+SEQUENCE:1
 SUMMARY:Eyüpspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261212T160000Z
 DTEND:20261212T181500Z
 STATUS:CONFIRMED
-LOCATION:Esenyurt Necmi Kadıoğlu Stadı\, İstanbul
+LOCATION:Recep Tayyip Erdoğan Stadyumu\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 15. Hafta\nKaynak: TFF (Türki
  ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
  d=317911
@@ -447,6 +449,21 @@ LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 16. Hafta\nKaynak: TFF (Türki
  ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
  d=317925
+END:VEVENT
+BEGIN:VEVENT
+UID:541fcdf3a09b6723f17f294e@galatasaray-calendar
+DTSTAMP:20261210T095015Z
+LAST-MODIFIED:20261210T095015Z
+SEQUENCE:0
+SUMMARY:Galatasaray - Muş Spor Kulübü
+CATEGORIES:Galatasaray,Futbol,Ziraat Türkiye Kupası
+DTSTART:20261223T173000Z
+DTEND:20261223T194500Z
+STATUS:CONFIRMED
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul -
+DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nKaynak: TFF (Türk
+ iye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&mac
+ Id=376884
 END:VEVENT
 BEGIN:VEVENT
 UID:bad89fd8c27961da408d1c13@galatasaray-calendar
