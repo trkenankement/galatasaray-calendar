@@ -10,17 +10,14 @@ from .. import ics
 from ..club import Club
 from ..http import SourceError
 from ..models import FOOTBALL, SOURCE_LABELS, TURKEY_TZ, Match
-from ..names import fold
+from ..names import fan_name, fold
+from ..published import season_start
 
 DEFAULT_LEAGUE_NAME = "Trendyol Süper Lig"
 RECENT_DAYS = 7
 UPCOMING_DAYS = 21
 _LEAGUE_WEEK = re.compile(rf"^Futbol · {DEFAULT_LEAGUE_NAME} · ([0-9]+)\. Hafta$")
 _UID = re.compile(r"[0-9a-f]{24}")
-
-
-def season_start(today: date) -> date:
-    return date(today.year if today.month >= 7 else today.year - 1, 7, 1)
 
 
 def recent_weeks(history: dict[int, Match], today: date) -> list[int]:
@@ -37,7 +34,7 @@ def read_league_history(path: Path, today: date, club: Club) -> dict[int, Match]
     matches: dict[int, Match] = {}
     start_of_season = season_start(today)
     for uid, event in ics._previous_events(path.read_text(encoding="utf-8")).items():
-        description = _unescape(ics._property(event, "DESCRIPTION") or "").splitlines()
+        description = _unescape(ics._property(event, "DESCRIPTION") or "").split("\n")
         week_label = _LEAGUE_WEEK.fullmatch(description[0]) if description else None
         if week_label is None:
             continue
@@ -50,9 +47,9 @@ def read_league_history(path: Path, today: date, club: Club) -> dict[int, Match]
         if not start_of_season <= day < date(start_of_season.year + 1, 7, 1):
             continue
         week = int(week_label[1])
-        home, sep, away = _unescape(ics._property(event, "SUMMARY") or "").partition(" - ")
+        home, away = ics.summary_teams(_unescape(ics._property(event, "SUMMARY") or "")) or ("", "")
         digest, _, domain = uid.partition("@")
-        if not sep or not home or not away or week in matches or not _UID.fullmatch(digest) or domain != club.uid_domain:
+        if not home or not away or week in matches or not _UID.fullmatch(digest) or domain != club.uid_domain:
             raise SourceError("Önceki Süper Lig takviminde geçersiz veya mükerrer maç kaydı")
         details = dict(line.split(": ", 1) for line in description[1:] if ": " in line)
         label, _, url = details.get("Kaynak", "").partition(" — ")
@@ -70,8 +67,8 @@ def read_league_history(path: Path, today: date, club: Club) -> dict[int, Match]
 
 def _team_key(name: str) -> str:
     # Only documented display differences between the two fixture sources.
-    name = fold(name)
-    return {"gaziantep futbol kulubu": "gaziantep fk", "istanbul basaksehir fk": "istanbul basaksehir"}.get(name, name)
+    name = fold(fan_name(name))
+    return {"istanbul basaksehir fk": "istanbul basaksehir"}.get(name, name)
 
 
 def same_teams(match: Match, home: str, away: str) -> bool:

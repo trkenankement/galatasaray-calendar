@@ -11,7 +11,7 @@ from ..club import CLUBS, Club, canonical_team_name
 from ..console import warn
 from ..http import SourceError, get_json
 from ..models import BASKETBALL, TURKEY_TZ, Match
-from ..names import english_title
+from ..names import english_title, fan_name
 from ._common import guard_skipped
 
 API_URL = "https://api-live.euroleague.net/v2/competitions"
@@ -24,7 +24,7 @@ def _club_name(side: dict[str, Any], own: Club) -> str:
         if profile.euroleague_code and club.get("code") == profile.euroleague_code:
             return profile.name
     raw = club.get("abbreviatedName") or club.get("name") or "?"
-    return canonical_team_name(raw) or canonical_team_name(club.get("name")) or raw
+    return canonical_team_name(raw) or canonical_team_name(club.get("name")) or fan_name(raw, BASKETBALL)
 
 
 def _round_label(game: dict[str, Any]) -> str:
@@ -59,7 +59,7 @@ def parse_game(game: dict[str, Any], competition: str, club: Club) -> Match | No
 
 
 def _current_season(session: requests.Session, code: str, today: date) -> str | None:
-    seasons = get_json(session, f"{API_URL}/{code}/seasons").get("data") or []
+    seasons = get_json(session, f"{API_URL}/{code}/seasons", format="json").get("data") or []
     started = [s for s in seasons if str(s.get("startDate", ""))[:10] <= today.isoformat()]
     if not started:
         return None
@@ -75,7 +75,7 @@ def fetch(session: requests.Session, today: date, club: Club) -> list[Match]:
         season = _current_season(session, code, today)
         if season is None:
             continue
-        payload = get_json(session, f"{API_URL}/{code}/seasons/{season}/games", teamCode=club.euroleague_code)
+        payload = get_json(session, f"{API_URL}/{code}/seasons/{season}/games", teamCode=club.euroleague_code, format="json")
         if not isinstance(payload, dict):
             raise SourceError("EuroLeague beklenmeyen yanıt biçimi döndürdü")
         for game in payload.get("data") or []:

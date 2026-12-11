@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import contextlib
 import re
+import weakref
 from dataclasses import dataclass, replace
 from datetime import date, datetime
 from typing import Any
@@ -14,7 +16,7 @@ from ..console import warn
 from ..http import SourceError, get_json
 from ..models import BASKETBALL, Match, kickoff_or_day
 from ..names import display_name, join_parts
-from ._common import guard_skipped
+from ._common import guard_skipped, is_club_side
 
 API_URL = "https://miniappapi.tbf.org.tr/webapi-service/api"
 LEAGUE_PREFIX = "bsl"
@@ -104,7 +106,7 @@ def _club_matches(session: requests.Session, club: Club, league_id: int, season_
         budget.rows += len(rows)
         for row in rows:
             teams = (row.get("homeTeam") or {}).get("name", ""), (row.get("awayTeam") or {}).get("name", "")
-            if not _in_season(row, season_id) or not any(club.matches(name) for name in teams):
+            if not _in_season(row, season_id) or not any(is_club_side(club, name) for name in teams):
                 continue
             match = parse_row(row, club)
             if match is None:
@@ -120,8 +122,23 @@ def _club_matches(session: requests.Session, club: Club, league_id: int, season_
     return matches
 
 
+# Aynı çalışmada lig ve kupa sağlayıcıları aynı oturumu kullanır; güncel sezon bir kez sorgulanır.
+_SEASON_CACHE: weakref.WeakKeyDictionary[Any, tuple[int, int, list[dict[str, Any]]]] = weakref.WeakKeyDictionary()
+
+
 def _current_season(session: requests.Session) -> tuple[int, int, list[dict[str, Any]]]:
     """TBF'nin güncel sezonu: Basketbol Süper Ligi'nin en yeni sezonu (programı açıklanmadıysa bir öncekisi)."""
+    try:
+        return _SEASON_CACHE[session]
+    except (KeyError, TypeError):  # TypeError: zayıf başvuru desteklemeyen oturum nesnesi
+        pass
+    season = _find_current_season(session)
+    with contextlib.suppress(TypeError):
+        _SEASON_CACHE[session] = season
+    return season
+
+
+def _find_current_season(session: requests.Session) -> tuple[int, int, list[dict[str, Any]]]:
     seasons = _seasons(session, LEAGUE_PREFIX)
     if not seasons:
         raise SourceError("TBF lig/sezon listesi boş döndü")
@@ -136,6 +153,11 @@ def _current_season(session: requests.Session) -> tuple[int, int, list[dict[str,
 def fetch_bsl(session: requests.Session, today: date, club: Club) -> list[Match]:
     league_id, season_id, weeks = _current_season(session)
     return _club_matches(session, club, league_id, season_id, weeks)
+
+
+def is_cup(match: Match) -> bool:
+    """Kupa sağlayıcısının maçı mı? (Lig adı "... Basketbol Süper Ligi", kupalar "... Kupası" biçimindedir.)"""
+    return match.source == "tbf" and "Kupa" in match.competition
 
 
 def fetch_cups(session: requests.Session, today: date, club: Club) -> list[Match]:

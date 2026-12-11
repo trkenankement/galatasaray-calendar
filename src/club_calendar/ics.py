@@ -8,17 +8,21 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from .club import Club
-from .models import MATCH_DURATION, SOURCE_LABELS, SPORT_LABELS, Match
+from .models import BASKETBALL, FOOTBALL, MATCH_DURATION, SOURCE_LABELS, SPORT_LABELS, Match
 
 TIMEZONE_ID = "Europe/Istanbul"
 CRLF = "\r\n"
 # RFC 5545 TEXT içinde yasak olan denetim karakterleri (sekme ve satır sonları hariç).
 _CONTROL_CHARS = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+# Unicode satır ayırıcıları (NEL, LINE/PARAGRAPH SEPARATOR): bazı okuyucular bunlarda satırı böler.
+_UNICODE_LINE_BREAKS = re.compile("[\x85\u2028\u2029]")
+# Takvimde futbol ile basketbol bir bakışta ayrılsın diye başlığın başına konan işaret (web sayfası da kullanır).
+SPORT_ICONS = {FOOTBALL: "\u26bd", BASKETBALL: "\U0001f3c0"}
 
 
 def escape_text(value: str) -> str:
     """TEXT değerini RFC 5545'e göre kaçışlar; kaynaktan gelen veri yeni bir özellik ekleyemez."""
-    value = _CONTROL_CHARS.sub("", value)
+    value = _UNICODE_LINE_BREAKS.sub("\n", _CONTROL_CHARS.sub("", value))
     return (
         value.replace("\\", "\\\\")
         .replace(";", "\\;")
@@ -47,6 +51,19 @@ def fold_line(line: str) -> str:
     return (CRLF + " ").join(chunks)
 
 
+def summary(match: Match) -> str:
+    """Etkinlik başlığı, ör. "⚽ Ev sahibi - Deplasman"; UID'ye dokunmaz, yalnızca görünen başlıktır."""
+    return f"{SPORT_ICONS[match.sport]} {match.home} - {match.away}"
+
+
+def summary_teams(text: str) -> tuple[str, str] | None:
+    """`summary` çıktısından (ev sahibi, deplasman) okur; işaretsiz eski başlıkları da kabul eder."""
+    for icon in SPORT_ICONS.values():
+        text = text.removeprefix(icon + " ")
+    home, sep, away = text.partition(" - ")
+    return (home, away) if sep and home and away else None
+
+
 def _utc(moment: datetime) -> str:
     return moment.astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
 
@@ -73,7 +90,7 @@ def event_lines(match: Match, stamp: str, club: Club) -> list[str]:
         "BEGIN:VEVENT",
         f"UID:{match.uid}@{club.uid_domain}",
         f"DTSTAMP:{stamp}",
-        f"SUMMARY:{escape_text(f'{match.home} - {match.away}')}",
+        f"SUMMARY:{escape_text(summary(match))}",
         f"CATEGORIES:{categories}",
     ]
     if match.time_confirmed:
@@ -126,7 +143,11 @@ def _previous_events(text: str) -> dict[str, list[str]]:
     to produce Match objects; only this generator's own published files are read.
     """
     lines: list[str] = []
-    for line in text.splitlines():
+    # Only CRLF/LF end a line; str.splitlines() would also split on U+0085/U+2028/U+2029 inside a value.
+    raw_lines = text.replace("\r\n", "\n").split("\n")
+    if raw_lines and raw_lines[-1] == "":
+        raw_lines.pop()
+    for line in raw_lines:
         if line.startswith((" ", "\t")):
             if not lines:
                 raise ValueError("Orphan folded line")
@@ -164,12 +185,34 @@ def _previous_events(text: str) -> dict[str, list[str]]:
     return events
 
 
+def _revision(event: list[str]) -> tuple[int, str]:
+    latest = max(_property(event, "DTSTAMP") or "", _property(event, "LAST-MODIFIED") or "")
+    return int(_property(event, "SEQUENCE") or "0"), latest
+
+
+def merged_history(texts: Iterable[str | None]) -> dict[str, list[str]]:
+    """Birden çok akışın önceki etkinliklerini birleştirir; aynı UID için en ileri revizyon seçilir.
+
+    Aynı etkinlik hem `-all` hem branş akışında yayınlanır; revizyon (SEQUENCE/DTSTAMP) bir kez,
+    hepsinin en yenisi üzerinden hesaplanırsa akışlar birbirinden ayrışmaz ve hiçbirinde geri gitmez.
+    """
+    merged: dict[str, list[str]] = {}
+    for text in texts:
+        if text is None:
+            continue
+        for uid, event in _previous_events(text).items():
+            if uid not in merged or _revision(event) > _revision(merged[uid]):
+                merged[uid] = event
+    return merged
+
+
 def render_calendar(
     matches: Iterable[Match], name: str, description: str, club: Club, *,
-    stamp: datetime | None = None, previous: str | None = None,
+    stamp: datetime | None = None, previous: str | None = None, history: dict[str, list[str]] | None = None,
 ) -> str:
+    """`history` verilirse (ör. merged_history) önceki etkinlikler `previous` yerine oradan alınır."""
     stamp_text = _utc(stamp or datetime.now(UTC))
-    old_events = _previous_events(previous) if previous is not None else {}
+    old_events = history if history is not None else (_previous_events(previous) if previous is not None else {})
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -208,13 +251,9 @@ def render_calendar(
     return CRLF.join(fold_line(line) for line in lines) + CRLF
 
 
-def write_if_changed(path: Path, content: str, *, ignore_prefixes: tuple[str, ...] = ()) -> bool:
+def write_if_changed(path: Path, content: str) -> bool:
     """İçerik gerçekten değiştiyse yazar; etkinlik metadata karşılaştırması üreticide yapılır."""
-
-    def comparable(text: str) -> list[str]:
-        return [line for line in text.splitlines() if not line.startswith(ignore_prefixes)] if ignore_prefixes else text.splitlines()
-
-    if path.exists() and comparable(path.read_text(encoding="utf-8")) == comparable(content):
+    if path.exists() and path.read_text(encoding="utf-8").splitlines() == content.splitlines():
         return False
     path.write_text(content, encoding="utf-8", newline="")  # newline="" -> CRLF olduğu gibi kalır
     return True

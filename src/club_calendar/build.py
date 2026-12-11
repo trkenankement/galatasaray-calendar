@@ -13,18 +13,21 @@ from pathlib import Path
 import requests
 
 from . import ics, site
-from .club import Club
+from .club import Club, canonical_team_name, canonical_venue
 from .console import error, log, warn
 from .feeds import feeds_for
 from .http import SourceError, new_session
 from .models import BASKETBALL, FOOTBALL, SPORT_LABELS, TURKEY_TZ, Match
+from .names import fan_name
 from .providers import Provider, providers_for, tff
 from .providers._league_history import read_league_history
 from .providers.bein import fetch_super_lig as fetch_backup_super_lig
+from .published import in_season, read_published_file
 from .stats import load_stats
 
 MIN_MATCHES_PER_SPORT = 5  # bunun altı, kaynakların ciddi biçimde bozulduğu anlamına gelir
 MAX_DISTANCE_DAYS = 500  # bir sezonluk takvimde bugünden bundan uzak tarih, ayrıştırma hatası demektir
+MAX_DROPPED_SHARE = 0.5  # zorunlu kaynak bilinen gelecek maçların yarısından fazlasını döndürmezse yayın durur
 
 
 @dataclass
@@ -68,8 +71,49 @@ def collect(providers: Iterable[Provider], session: requests.Session, today: dat
 def unique(matches: Iterable[Match]) -> list[Match]:
     by_uid: dict[str, Match] = {}
     for match in matches:
+        # Önceki takvimden korunan maçlar da (eski yazımlarla) aynı kanonik adlarla yayınlanır.
+        match = replace(
+            match,
+            home=canonical_team_name(match.home) or fan_name(match.home, match.sport),
+            away=canonical_team_name(match.away) or fan_name(match.away, match.sport),
+            venue=canonical_venue(match.venue),
+        )
         by_uid.setdefault(match.uid, match)
     return sorted(by_uid.values(), key=lambda m: m.sort_key)
+
+
+def shrink_problem(known: list[Match], fresh: list[Match], today: date) -> str | None:
+    """Önceki takvimde bilinen gelecek maçlar kaynağın yeni yanıtında büyük ölçüde yoksa sorun bildirir.
+
+    En az maç sınırı olmayan zorunlu kaynaklar (UEFA, EuroLeague, TBF kupaları) boş ya da eksik yanıt
+    verdiğinde maçlar sessizce silinmesin; yayındaki son sağlam sürüm korunur.
+    """
+    future = {m.uid for m in known if m.day >= today}
+    if not future:
+        return None
+    missing = future - {m.uid for m in fresh}
+    if missing == future:
+        return f"önceki takvimde bilinen {len(future)} gelecek maçın hiçbiri kaynakta bulunamadı"
+    if len(missing) > MAX_DROPPED_SHARE * len(future):
+        return f"önceki takvimde bilinen {len(future)} gelecek maçın {len(missing)} tanesi kaynakta bulunamadı"
+    return None
+
+
+def apply_published(outcomes: list[Outcome], published: list[Match], today: date) -> None:
+    """Önceki takvime göre: okunamayan isteğe bağlı kaynağın maçlarını korur, zorunlu kaynağın küçülmesini durdurur."""
+    for outcome in outcomes:
+        owns = outcome.provider.owns
+        if owns is None:
+            continue
+        known = [m for m in published if owns(m) and in_season(m, today)]
+        if outcome.error is not None and not outcome.provider.required:
+            outcome.matches = known
+            if known:
+                warn(f"{outcome.provider.name}: önceki takvimdeki {len(known)} maç korundu.")
+        elif outcome.error is None and outcome.provider.required and outcome.provider.min_matches == 0:
+            problem = shrink_problem(known, outcome.matches, today)
+            if problem:
+                outcome.error = f"SourceError: {problem}; kaynak eksik veri döndürmüş olabilir"
 
 
 def coverage_problems(matches: list[Match]) -> list[str]:
@@ -87,28 +131,53 @@ def date_problems(matches: list[Match], today: date) -> list[str]:
     return [f"{m.home} - {m.away} ({m.competition}) maçının tarihi mantıksız: {m.day:%d.%m.%Y}" for m in off[:5]]
 
 
+def name_warnings(matches: list[Match], club: Club) -> list[str]:
+    """Kulübün kendi tarafı kanonik adla yazılmamışsa (yeni sponsor adı vb.) takma ad eksik demektir."""
+    unknown = sorted({
+        f"{m.home} - {m.away} ({m.competition})" for m in matches if club.name not in (m.home, m.away)
+    })
+    return [
+        f"Kulübün kendi takım adı tanınmadı: {item}; club.py'deki TEAM_ALIASES güncellenmeli" for item in unknown[:5]
+    ]
+
+
 def write_outputs(out_dir: Path, matches: list[Match], now: datetime, club: Club) -> dict[str, bool]:
     """Dosyaları yazar; yalnızca gerçekten değişenler için True döndürür."""
     out_dir.mkdir(parents=True, exist_ok=True)
     changed: dict[str, bool] = {}
     calendars: dict[str, str] = {}
-    for feed in feeds_for(club):
-        path = out_dir / feed.filename
+    feeds = feeds_for(club)
+    previous = {
+        feed.filename: (out_dir / feed.filename).read_text(encoding="utf-8")
+        if (out_dir / feed.filename).exists() else None
+        for feed in feeds
+    }
+    # Revizyonlar (DTSTAMP/SEQUENCE/LAST-MODIFIED) UID başına bir kez, ilk akışta (tüm maçlar) hesaplanır;
+    # branş akışları aynı etkinliği aynı revizyonla yayınlar.
+    history = ics.merged_history(previous.values())
+    for feed in feeds:
         calendars[feed.filename] = ics.render_calendar(
-            feed.select(matches), feed.calendar_name, feed.description, club, stamp=now.astimezone(UTC),
-            previous=path.read_text(encoding="utf-8") if path.exists() else None,
+            feed.select(matches), feed.calendar_name, feed.calendar_description, club, stamp=now.astimezone(UTC),
+            history=history,
         )
+        if feed is feeds[0]:
+            history = ics._previous_events(calendars[feed.filename])
     # Validate every feed's history before changing any published output.
     for filename, content in calendars.items():
         changed[filename] = ics.write_if_changed(out_dir / filename, content)
     page = site.render_index(matches, now, club, load_stats(out_dir / "stats.json"))
-    changed["index.html"] = ics.write_if_changed(out_dir / "index.html", page, ignore_prefixes=())
+    changed["index.html"] = ics.write_if_changed(out_dir / "index.html", page)
     # Son kontrol zamanı her çalışmada değişir; bu yüzden git'te izlenmez (.gitignore) ama siteye girer.
-    (out_dir / "last_check.txt").write_text(now.strftime("%d.%m.%Y %H:%M (TSİ)") + "\n", encoding="utf-8")
+    # ISO 8601 ve saat farkıyla yazılır; sayfa betiği saat dilimini tahmin etmeden okur.
+    (out_dir / "last_check.txt").write_text(
+        now.astimezone(TURKEY_TZ).isoformat(timespec="seconds") + "\n", encoding="utf-8"
+    )
     return changed
 
 
-def write_step_summary(outcomes: list[Outcome], matches: list[Match], club: Club) -> None:
+def write_step_summary(
+    outcomes: list[Outcome], matches: list[Match], club: Club, warnings: Iterable[str] = (),
+) -> None:
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
         return
@@ -118,6 +187,7 @@ def write_step_summary(outcomes: list[Outcome], matches: list[Match], club: Club
         lines.append(f"| {outcome.provider.name} | {status} | {len(outcome.matches)} |")
     football = sum(1 for m in matches if m.sport == FOOTBALL)
     lines += ["", f"Toplam: **{football}** futbol, **{len(matches) - football}** basketbol maçı."]
+    lines += [f"- ⚠️ {message}" for message in warnings]
     with open(path, "a", encoding="utf-8") as handle:
         handle.write("\n".join(lines) + "\n")
 
@@ -136,6 +206,16 @@ def run(
     providers = providers_for(club) if providers is None else providers
     session = session or new_session()
     previous = out_dir / f"{club.key}-football.ics"
+    try:
+        published = read_published_file(out_dir / feeds_for(club)[0].filename, club)
+    except (OSError, ValueError) as exc:
+        warn(f"Önceki takvim okunamadı; önceki maçlar korunamayacak: {exc}")
+        published = []
+    if use_default_sources:
+        providers = tuple(
+            replace(provider, fetch=partial(tff.fetch_cup, previous=published)) if provider.id == "tff-kupa" else provider
+            for provider in providers
+        )
     if use_default_sources and recent:
         try:
             history = read_league_history(previous, now.date(), club)
@@ -165,6 +245,8 @@ def run(
                 outcome.error = None
             break
 
+    apply_published(outcomes, published, now.date())
+
     errors: list[str] = []
     for outcome in outcomes:
         name = outcome.provider.name
@@ -173,12 +255,17 @@ def run(
         elif outcome.provider.required:
             errors.append(f"{name}: {outcome.error}")
             log(f"✗ {name}: {outcome.error}")
+        elif outcome.matches:
+            warn(f"{name} okunamadı; önceki takvimdeki maçları korunarak yayınlanıyor: {outcome.error}")
         else:
             warn(f"{name} okunamadı, bu kaynak bu çalışmada atlandı: {outcome.error}")
 
     matches = unique(m for outcome in outcomes for m in outcome.matches)
     errors += coverage_problems(matches) + date_problems(matches, now.date())
-    write_step_summary(outcomes, matches, club)
+    warnings = name_warnings(matches, club)
+    for message in warnings:
+        warn(message)
+    write_step_summary(outcomes, matches, club, warnings)
 
     if errors:
         for message in errors:

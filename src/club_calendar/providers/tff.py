@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from collections.abc import Iterable
 from dataclasses import dataclass, replace
 from datetime import date
 
@@ -14,6 +15,8 @@ from ..console import log, warn
 from ..http import SourceError, get_html
 from ..models import FOOTBALL, Match, kickoff_or_day
 from ..names import display_name, fold, join_parts, tr_lower
+from ..published import in_season
+from ._common import is_club_side
 from ._league_history import DEFAULT_LEAGUE_NAME, recent_weeks, same_teams, season_start
 
 BASE_URL = "https://www.tff.org/Default.aspx"
@@ -30,6 +33,7 @@ _PENALTIES = re.compile(r"\((\d+)\s*-\s*(\d+)\s*P\.?\)", re.IGNORECASE)
 _TIME = re.compile(r"(\d{1,2}):(\d{2})")
 _MAC_ID = re.compile(r"macId=(\d+)", re.IGNORECASE)
 _SCORE = re.compile(r"(\d+)\s*-\s*(\d+)")
+_VENUE_SEPARATOR = re.compile(r"\s+-(?:\s+|$)")
 _WEEK_LABEL = re.compile(r"\d+\.\s*Hafta")
 _CUP_DATE = re.compile(r"(\d{1,2})\s+([^\d\s]+)\s+(\d{4})(?:\s+(\d{1,2}):(\d{2}))?")
 _TR_MONTHS = {
@@ -104,7 +108,7 @@ def parse_week(html: str, club: Club) -> list[Fixture]:
     for row in soup.select("tr.haftaninMaclariTr"):
         home = _text(row.select_one("td.haftaninMaclariEv"))
         away = _text(row.select_one("td.haftaninMaclariDeplasman"))
-        if not (club.matches(home) or club.matches(away)):
+        if not (is_club_side(club, home) or is_club_side(club, away)):
             continue
         date_text = _text(row.find("span", id=re.compile(r"lblTarih$")))
         time_text = _text(row.find("span", id=re.compile(r"lblSaat$")))
@@ -131,8 +135,9 @@ def parse_week(html: str, club: Club) -> list[Fixture]:
 def parse_venue(html: str) -> str:
     """Maç detay sayfasından "Stadyum, Şehir" bilgisini çıkarır."""
     link = BeautifulSoup(html, "html.parser").find("a", id=re.compile(r"lnkStad$"))
-    stadium, _, city = _text(link).partition(" - ")
-    return join_parts(display_name(stadium), display_name(city))
+    # Biçim "STADYUM - ŞEHİR - İLÇE"; ilçe boş olabilir ("... - İSTANBUL -"). İlçe şehirle birlikte gereksizdir.
+    parts = [part for part in _VENUE_SEPARATOR.split(_text(link)) if part.strip(" -")]
+    return join_parts(*(display_name(part) for part in parts[:2]))
 
 
 def _with_venues(session: requests.Session, matches: list[Match]) -> list[Match]:
@@ -209,7 +214,7 @@ def parse_cup(html: str, club: Club) -> list[Match]:
             continue
         home = _text(row.find(id=re.compile(r"lblTakim1$")))
         away = _text(row.find(id=re.compile(r"lblTakim2$")))
-        if not (club.matches(home) or club.matches(away)):
+        if not (is_club_side(club, home) or is_club_side(club, away)):
             continue
         found = _CUP_DATE.search(_text(span))
         month = _TR_MONTHS.get(tr_lower(found.group(2))) if found else None
@@ -230,9 +235,19 @@ def parse_cup(html: str, club: Club) -> list[Match]:
     return matches
 
 
-def fetch_cup(session: requests.Session, today: date, club: Club) -> list[Match]:
+def fetch_cup(
+    session: requests.Session, today: date, club: Club, *, previous: Iterable[Match] = (),
+) -> list[Match]:
+    """Kupa sayfası yalnızca güncel turu gösterir; önceki turların yayımlanmış maçları korunur.
+
+    `previous`: önceki takvimdeki maçlar. Bu sezonun kupa maçları UID (TFF macId) ile birleştirilir;
+    aynı maç sayfada da varsa sayfadaki güncel bilgi kullanılır.
+    """
     html = get_html(session, BASE_URL, encoding=ENCODING, pageID=CUP_PAGE)
-    return _with_venues(session, parse_cup(html, club))
+    fresh = _with_venues(session, parse_cup(html, club))
+    merged = {m.uid: m for m in previous if m.competition == CUP_NAME and m.sport == FOOTBALL and in_season(m, today)}
+    merged.update((m.uid, m) for m in fresh)
+    return sorted(merged.values(), key=lambda m: m.sort_key)
 
 
 # --- Süper Kupa ------------------------------------------------------------------------------
@@ -250,7 +265,7 @@ def parse_super_cup(html: str, since: date, club: Club) -> list[Match]:
             continue
         day = _DATE.fullmatch(_text(cells[0]))
         home, away = _text(cells[2]), _text(cells[4])
-        if not day or not (club.matches(home) or club.matches(away)):
+        if not day or not (is_club_side(club, home) or is_club_side(club, away)):
             continue
         played = date(int(day.group(3)), int(day.group(2)), int(day.group(1)))
         if played < since:
