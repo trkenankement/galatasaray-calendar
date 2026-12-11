@@ -5,14 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 NAME:Galatasaray Futbol Maçları
 X-WR-CALNAME:Galatasaray Futbol Maçları
-X-WR-CALDESC:Galatasaray erkek futbol takımının maçları
+X-WR-CALDESC:Galatasaray erkek futbol takımının maçları. Futbol: Süpe
+ r Lig\, Türkiye Kupası\, Süper Kupa ve UEFA kupaları.
 X-WR-TIMEZONE:Europe/Istanbul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:9924da1ba826989f8082ae1f@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Arca Çorum FK
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Arca Çorum FK
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20260814T183000Z
 DTEND:20260814T204500Z
@@ -23,8 +26,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 1. Hafta\nSonuç: 2-2\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:46744aa7097a809954221ede@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Erzurumspor FK - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Erzurumspor FK - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20260821T183000Z
 DTEND:20260821T204500Z
@@ -35,8 +40,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 2. Hafta\nSonuç: 0-4\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:bdc8371ca0f01650542cac91@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Göztepe
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Göztepe
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20260829T183300Z
 DTEND:20260829T204800Z
@@ -47,8 +54,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 3. Hafta\nSonuç: 3-2\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:24192f6de6a8c76434b92878@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:İstanbul Başakşehir FK - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ İstanbul Başakşehir FK - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20260904T170000Z
 DTEND:20260904T191500Z
@@ -59,8 +68,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 4. Hafta\nSonuç: 2-3\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:2b5237ad73f2da0b8e9eae1b@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Sporting CP - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Sporting CP - Galatasaray
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20260909T190000Z
 DTEND:20260909T211500Z
@@ -71,8 +82,10 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 1. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:89497bdbf31ef42db985d912@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Kocaelispor
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Kocaelispor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20260913T170000Z
 DTEND:20260913T191500Z
@@ -83,8 +96,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 5. Hafta\nSonuç: 1-0\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:02986f2d0d367c337c2a008b@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Trabzonspor - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Trabzonspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20260919T170000Z
 DTEND:20260919T191500Z
@@ -95,8 +110,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 6. Hafta\nSonuç: 4-0\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:190c74b37d5cbe463a31c835@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Kasımpaşa
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Kasımpaşa
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261009T170000Z
 DTEND:20261009T191500Z
@@ -107,20 +124,24 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 7. Hafta\nSonuç: 3-1\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:0d47a8f54136faadbc66e507@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Barcelona
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Barcelona
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261013T190000Z
 DTEND:20261013T211500Z
 STATUS:CONFIRMED
-LOCATION:Ali Sami Yen Spor Kompleksi\, Istanbul
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 2. Hafta\nSon
  uç: 1-4\nKaynak: UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:f44a67ba72b7cdf34fb8d3e8@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Gençlerbirliği - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Gençlerbirliği - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261017T130000Z
 DTEND:20261017T151500Z
@@ -131,8 +152,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 8. Hafta\nSonuç: 0-1\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:bb42d9a6695e99f2007ea64a@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Lille - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Lille - Galatasaray
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261021T164500Z
 DTEND:20261021T190000Z
@@ -143,8 +166,10 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 3. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:11c4eafcaea0add0de5e2c47@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Fenerbahçe
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Fenerbahçe
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261026T183000Z
 DTEND:20261026T204500Z
@@ -155,8 +180,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 9. Hafta\nSonuç: 2-1\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:1adfb2a28c1164bc31c8ebd9@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Tümosan Konyaspor - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Tümosan Konyaspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261030T170000Z
 DTEND:20261030T191500Z
@@ -167,20 +194,24 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 10. Hafta\nSonuç: 0-4\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:22962ae196c0b2fb25f78604@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Stuttgart
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Stuttgart
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261103T174500Z
 DTEND:20261103T200000Z
 STATUS:CONFIRMED
-LOCATION:Ali Sami Yen Spor Kompleksi\, Istanbul
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 4. Hafta\nSon
  uç: 2-0\nKaynak: UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:268c2e68a692985e368cabec@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Amed Sportif Faaliyetler
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Amedspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261107T160000Z
 DTEND:20261107T181500Z
@@ -191,10 +222,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 11. Hafta\nSonuç: 4-3\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:da5f98fb5c766d32e5d8e4f8@galatasaray-calendar
-DTSTAMP:20261122T012849Z
-LAST-MODIFIED:20261122T012849Z
-SEQUENCE:2
-SUMMARY:Galatasaray - Samsunspor
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:3
+SUMMARY:⚽ Galatasaray - Samsunspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261121T130000Z
 DTEND:20261121T151500Z
@@ -205,24 +236,24 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 12. Hafta\nSonuç: 2-1\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:cb3d5699c7c81af55c8e341e@galatasaray-calendar
-DTSTAMP:20261125T104954Z
-LAST-MODIFIED:20261125T104954Z
-SEQUENCE:1
-SUMMARY:Galatasaray - Aston Villa
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:2
+SUMMARY:⚽ Galatasaray - Aston Villa
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261124T174500Z
 DTEND:20261124T200000Z
 STATUS:CONFIRMED
-LOCATION:Ali Sami Yen Spor Kompleksi\, Istanbul
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 5. Hafta\nSon
  uç: 1-0\nKaynak: UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:d29bc510166ad08333ae9859@galatasaray-calendar
-DTSTAMP:20261207T024236Z
-LAST-MODIFIED:20261207T024236Z
-SEQUENCE:2
-SUMMARY:Beşiktaş - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:3
+SUMMARY:⚽ Beşiktaş - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261130T180000Z
 DTEND:20261130T201500Z
@@ -233,10 +264,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nSonuç: 1-1\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:026895cc10d1512646eac728@galatasaray-calendar
-DTSTAMP:20261207T024236Z
-LAST-MODIFIED:20261207T024236Z
-SEQUENCE:2
-SUMMARY:Galatasaray - Çaykur Rizespor
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:3
+SUMMARY:⚽ Galatasaray - Çaykur Rizespor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261204T170000Z
 DTEND:20261204T191500Z
@@ -247,10 +278,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 3-2\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:022aec8cf8717419ce337763@galatasaray-calendar
-DTSTAMP:20261209T055707Z
-LAST-MODIFIED:20261209T055707Z
-SEQUENCE:1
-SUMMARY:AEK Athens - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:2
+SUMMARY:⚽ AEK - Galatasaray
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261208T200000Z
 DTEND:20261208T221500Z
@@ -261,10 +292,10 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:334d07ba208faa5ba89ee88e@galatasaray-calendar
-DTSTAMP:20261210T095015Z
-LAST-MODIFIED:20261210T095015Z
-SEQUENCE:1
-SUMMARY:Eyüpspor - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:2
+SUMMARY:⚽ Eyüpspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261212T160000Z
 DTEND:20261212T181500Z
@@ -276,8 +307,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 15. Hafta\nKaynak: TFF (Türki
 END:VEVENT
 BEGIN:VEVENT
 UID:a259be2a7f919157dd60e95d@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Corendon Alanyaspor
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Corendon Alanyaspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261219T160000Z
 DTEND:20261219T181500Z
@@ -289,65 +322,69 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 16. Hafta\nKaynak: TFF (Türki
 END:VEVENT
 BEGIN:VEVENT
 UID:541fcdf3a09b6723f17f294e@galatasaray-calendar
-DTSTAMP:20261210T095015Z
-LAST-MODIFIED:20261210T095015Z
-SEQUENCE:0
-SUMMARY:Galatasaray - Muş Spor Kulübü
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Muşspor
 CATEGORIES:Galatasaray,Futbol,Ziraat Türkiye Kupası
 DTSTART:20261223T173000Z
 DTEND:20261223T194500Z
 STATUS:CONFIRMED
-LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul -
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nKaynak: TFF (Türk
  iye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&mac
  Id=376884
 END:VEVENT
 BEGIN:VEVENT
 UID:7f2cc9db90d1f7d9dddd123a@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Gaziantep Futbol Kulübü - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Gaziantep FK - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+DTSTART:20270115T170000Z
+DTEND:20270115T191500Z
+STATUS:CONFIRMED
 LOCATION:Gaziantep Stadyumu\, Gaziantep
-DESCRIPTION:Futbol · Trendyol Süper Lig · 17. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317928
+DESCRIPTION:Futbol · Trendyol Süper Lig · 17. Hafta\nKaynak: TFF (Türki
+ ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
+ d=317928
 END:VEVENT
 BEGIN:VEVENT
 UID:75ef34b8bffd838ec6368642@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Feyenoord
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Feyenoord
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20270119T174500Z
 DTEND:20270119T200000Z
 STATUS:CONFIRMED
-LOCATION:Ali Sami Yen Spor Kompleksi\, Istanbul
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 7. Hafta\nKay
  nak: UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:f81059ed5f591a6eaff0cb92@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Arca Çorum FK - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Arca Çorum FK - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+DTSTART:20270123T130000Z
+DTEND:20270123T151500Z
+STATUS:CONFIRMED
 LOCATION:Çorum Şehir Stadyumu\, Çorum
-DESCRIPTION:Futbol · Trendyol Süper Lig · 18. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317943
+DESCRIPTION:Futbol · Trendyol Süper Lig · 18. Hafta\nKaynak: TFF (Türki
+ ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
+ d=317943
 END:VEVENT
 BEGIN:VEVENT
 UID:18be00645df2e3c5abb68d7f@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Paris - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Paris Saint-Germain - Galatasaray
 CATEGORIES:Galatasaray,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20270127T200000Z
 DTEND:20270127T221500Z
@@ -358,29 +395,31 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 8. Hafta\nKay
 END:VEVENT
 BEGIN:VEVENT
 UID:b990ecf46dd8c0b912b98c9e@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Erzurumspor FK
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Erzurumspor FK
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+DTSTART:20270131T160000Z
+DTEND:20270131T181500Z
+STATUS:CONFIRMED
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 19. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317954
+DESCRIPTION:Futbol · Trendyol Süper Lig · 19. Hafta\nKaynak: TFF (Türki
+ ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
+ d=317954
 END:VEVENT
 BEGIN:VEVENT
 UID:c4107e329e5a2ff5675edc3a@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Göztepe - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Göztepe - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Isonem Park Gürsel Aksel Spor Ve Sağlıklı Yaşam M.
+LOCATION:Isonem Park Gürsel Aksel Spor ve Sağlıklı Yaşam M.
 DESCRIPTION:Futbol · Trendyol Süper Lig · 20. Hafta\nMaç saati henüz a
  çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
  nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
@@ -388,8 +427,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 20. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:0d8718ba764d2d3733a748a7@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - İstanbul Başakşehir FK
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - İstanbul Başakşehir FK
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -403,10 +444,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 21. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:852d0d50e60e6b41720f803a@galatasaray-calendar
-DTSTAMP:20261125T105850Z
-LAST-MODIFIED:20261125T105850Z
-SEQUENCE:1
-SUMMARY:Kocaelispor - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:2
+SUMMARY:⚽ Kocaelispor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
@@ -420,8 +461,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 22. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:b1bc4e73065c06b392b6d2cf@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Trabzonspor
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Trabzonspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
@@ -435,14 +478,16 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 23. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:de92249c7f64ea4d48204d40@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Kasımpaşa - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Kasımpaşa - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Recep Tayyip Erdoğan Stadyumu
+LOCATION:Recep Tayyip Erdoğan Stadyumu\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 24. Hafta\nMaç saati henüz a
  çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
  nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
@@ -450,8 +495,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 24. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:008dafde40ec836e479f253c@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Gençlerbirliği
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Gençlerbirliği
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
@@ -465,14 +512,16 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 25. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:ce060871d9eb8be07a8fec6d@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Fenerbahçe - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Fenerbahçe - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 26. Hafta\nMaç saati henüz a
  çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
  nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
@@ -480,8 +529,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 26. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:95fbf307e21a10748c20bf93@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Tümosan Konyaspor
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Tümosan Konyaspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
@@ -495,8 +546,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 27. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:ad297b0ac40683f3c825f446@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Amed Sportif Faaliyetler - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Amedspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
@@ -510,8 +563,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 28. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:17c3eaa7648f6cfc6ac48abc@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Samsunspor - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Samsunspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
@@ -525,8 +580,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 29. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe0bad07adfc4c9726c64f4@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Beşiktaş
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Beşiktaş
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
@@ -540,8 +597,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 30. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:851658c8076a4e472a95dc18@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Çaykur Rizespor - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Çaykur Rizespor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
@@ -555,8 +614,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 31. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:12d56a92f80514b6bbc1797d@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Eyüpspor
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Eyüpspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
@@ -570,10 +631,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 32. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:e6478017df77e12ae3a297ae@galatasaray-calendar
-DTSTAMP:20261122T012849Z
-LAST-MODIFIED:20261122T012849Z
-SEQUENCE:1
-SUMMARY:Corendon Alanyaspor - Galatasaray
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:2
+SUMMARY:⚽ Corendon Alanyaspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
@@ -587,8 +648,10 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 33. Hafta\nMaç saati henüz a
 END:VEVENT
 BEGIN:VEVENT
 UID:ab02cb52c4bb0968d1c99d74@galatasaray-calendar
-DTSTAMP:20261108T005005Z
-SUMMARY:Galatasaray - Gaziantep Futbol Kulübü
+DTSTAMP:20261211T140511Z
+LAST-MODIFIED:20261211T140511Z
+SEQUENCE:1
+SUMMARY:⚽ Galatasaray - Gaziantep FK
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
