@@ -162,9 +162,9 @@ DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 10. Haft
 END:VEVENT
 BEGIN:VEVENT
 UID:745bdc625d3937071ff96faf@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261212T205624Z
+LAST-MODIFIED:20261212T205624Z
+SEQUENCE:2
 SUMMARY:🏀 Galatasaray - Anadolu Efes
 CATEGORIES:Galatasaray,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART:20261212T173000Z
@@ -172,7 +172,8 @@ DTEND:20261212T193000Z
 STATUS:CONFIRMED
 LOCATION:Sinan Erdem Spor Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 11. Haft
- a\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Federasyonu)
+ a\nSonuç: 63-84\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Fede
+ rasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:782dd3d246f0f45ff75cb4f5@galatasaray-calendar

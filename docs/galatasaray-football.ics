@@ -292,18 +292,18 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:334d07ba208faa5ba89ee88e@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:2
+DTSTAMP:20261212T205624Z
+LAST-MODIFIED:20261212T205624Z
+SEQUENCE:3
 SUMMARY:⚽ Eyüpspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART:20261212T160000Z
 DTEND:20261212T181500Z
 STATUS:CONFIRMED
 LOCATION:Recep Tayyip Erdoğan Stadyumu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 15. Hafta\nKaynak: TFF (Türki
- ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
- d=317911
+DESCRIPTION:Futbol · Trendyol Süper Lig · 15. Hafta\nSonuç: 0-4\nKaynak
+ : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
+ ageId=29&macId=317911
 END:VEVENT
 BEGIN:VEVENT
 UID:a259be2a7f919157dd60e95d@galatasaray-calendar
