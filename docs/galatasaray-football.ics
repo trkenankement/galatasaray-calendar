@@ -409,26 +409,28 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 19. Hafta\nKaynak: TFF (Türki
 END:VEVENT
 BEGIN:VEVENT
 UID:c4107e329e5a2ff5675edc3a@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Göztepe - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Isonem Park Gürsel Aksel Spor ve Sağlıklı Yaşam M.
-DESCRIPTION:Futbol · Trendyol Süper Lig · 20. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317961
+LOCATION:Isonem Park Gürsel Aksel Spor ve Sağlıklı Yaşam Merkezi\, İz
+ mir
+DESCRIPTION:Futbol · Trendyol Süper Lig · 20. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317961
 END:VEVENT
 BEGIN:VEVENT
 UID:0d8718ba764d2d3733a748a7@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Galatasaray - İstanbul Başakşehir FK
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270214
@@ -436,16 +438,17 @@ DTEND;VALUE=DATE:20270215
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 21. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317966
+DESCRIPTION:Futbol · Trendyol Süper Lig · 21. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317966
 END:VEVENT
 BEGIN:VEVENT
 UID:852d0d50e60e6b41720f803a@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:2
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:3
 SUMMARY:⚽ Kocaelispor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270221
@@ -453,16 +456,17 @@ DTEND;VALUE=DATE:20270222
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Turka Araç Muayene Kocaeli Stadyumu\, Kocaeli
-DESCRIPTION:Futbol · Trendyol Süper Lig · 22. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317979
+DESCRIPTION:Futbol · Trendyol Süper Lig · 22. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:b1bc4e73065c06b392b6d2cf@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Galatasaray - Trabzonspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270228
@@ -470,16 +474,17 @@ DTEND;VALUE=DATE:20270301
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 23. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317982
+DESCRIPTION:Futbol · Trendyol Süper Lig · 23. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317982
 END:VEVENT
 BEGIN:VEVENT
 UID:de92249c7f64ea4d48204d40@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Kasımpaşa - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270307
@@ -487,16 +492,17 @@ DTEND;VALUE=DATE:20270308
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Recep Tayyip Erdoğan Stadyumu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 24. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317997
+DESCRIPTION:Futbol · Trendyol Süper Lig · 24. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317997
 END:VEVENT
 BEGIN:VEVENT
 UID:008dafde40ec836e479f253c@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Galatasaray - Gençlerbirliği
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270314
@@ -504,16 +510,17 @@ DTEND;VALUE=DATE:20270315
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 25. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318004
+DESCRIPTION:Futbol · Trendyol Süper Lig · 25. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318004
 END:VEVENT
 BEGIN:VEVENT
 UID:ce060871d9eb8be07a8fec6d@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270321
@@ -521,16 +528,17 @@ DTEND;VALUE=DATE:20270322
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 26. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318015
+DESCRIPTION:Futbol · Trendyol Süper Lig · 26. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318015
 END:VEVENT
 BEGIN:VEVENT
 UID:95fbf307e21a10748c20bf93@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Galatasaray - Tümosan Konyaspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270404
@@ -538,50 +546,53 @@ DTEND;VALUE=DATE:20270405
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 27. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318023
+DESCRIPTION:Futbol · Trendyol Süper Lig · 27. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318023
 END:VEVENT
 BEGIN:VEVENT
 UID:ad297b0ac40683f3c825f446@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Amedspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Diyarbakır Stadyumu
-DESCRIPTION:Futbol · Trendyol Süper Lig · 28. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318033
+LOCATION:Diyarbakır Stadyumu\, Diyarbakır
+DESCRIPTION:Futbol · Trendyol Süper Lig · 28. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318033
 END:VEVENT
 BEGIN:VEVENT
 UID:17c3eaa7648f6cfc6ac48abc@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Samsunspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Samsun Yeni 19 Mayıs\, Samsun
-DESCRIPTION:Futbol · Trendyol Süper Lig · 29. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318042
+LOCATION:Samsun Yeni 19 Mayıs Stadyumu\, Samsun
+DESCRIPTION:Futbol · Trendyol Süper Lig · 29. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318042
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe0bad07adfc4c9726c64f4@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Galatasaray - Beşiktaş
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270425
@@ -589,33 +600,35 @@ DTEND;VALUE=DATE:20270426
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 30. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318052
+DESCRIPTION:Futbol · Trendyol Süper Lig · 30. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318052
 END:VEVENT
 BEGIN:VEVENT
 UID:851658c8076a4e472a95dc18@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Çaykur Rizespor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Çaykur Didi
-DESCRIPTION:Futbol · Trendyol Süper Lig · 31. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318060
+LOCATION:Çaykur Didi Stadyumu\, Rize
+DESCRIPTION:Futbol · Trendyol Süper Lig · 31. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318060
 END:VEVENT
 BEGIN:VEVENT
 UID:12d56a92f80514b6bbc1797d@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Galatasaray - Eyüpspor
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270509
@@ -623,16 +636,17 @@ DTEND;VALUE=DATE:20270510
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 32. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318064
+DESCRIPTION:Futbol · Trendyol Süper Lig · 32. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318064
 END:VEVENT
 BEGIN:VEVENT
 UID:e6478017df77e12ae3a297ae@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:2
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:3
 SUMMARY:⚽ Corendon Alanyaspor - Galatasaray
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270516
@@ -640,16 +654,17 @@ DTEND;VALUE=DATE:20270517
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Alanya Rgüzel Stadyumu\, Antalya
-DESCRIPTION:Futbol · Trendyol Süper Lig · 33. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318078
+DESCRIPTION:Futbol · Trendyol Süper Lig · 33. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318078
 END:VEVENT
 BEGIN:VEVENT
 UID:ab02cb52c4bb0968d1c99d74@galatasaray-calendar
-DTSTAMP:20261211T140511Z
-LAST-MODIFIED:20261211T140511Z
-SEQUENCE:1
+DTSTAMP:20261214T080230Z
+LAST-MODIFIED:20261214T080230Z
+SEQUENCE:2
 SUMMARY:⚽ Galatasaray - Gaziantep FK
 CATEGORIES:Galatasaray,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270523
@@ -657,9 +672,10 @@ DTEND;VALUE=DATE:20270524
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 34. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318081
+DESCRIPTION:Futbol · Trendyol Süper Lig · 34. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318081
 END:VEVENT
 END:VCALENDAR
