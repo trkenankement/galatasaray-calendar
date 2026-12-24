@@ -501,18 +501,18 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 16. Hafta\nSonuç: 1-1\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:541fcdf3a09b6723f17f294e@galatasaray-calendar
-DTSTAMP:20261219T004436Z
-LAST-MODIFIED:20261219T004436Z
-SEQUENCE:2
+DTSTAMP:20261224T013648Z
+LAST-MODIFIED:20261224T013648Z
+SEQUENCE:3
 SUMMARY:⚽ Galatasaray - Muşspor
 CATEGORIES:Galatasaray,Futbol,Ziraat Türkiye Kupası
 DTSTART:20261223T173000Z
 DTEND:20261223T194500Z
 STATUS:CONFIRMED
 LOCATION:Rams Esenler Erokspor Stadyumu\, İstanbul
-DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nKaynak: TFF (Türk
- iye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&mac
- Id=376884
+DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nSonuç: 7-0\nKayna
+ k: TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?
+ pageId=29&macId=376884
 END:VEVENT
 BEGIN:VEVENT
 UID:bad89fd8c27961da408d1c13@galatasaray-calendar
